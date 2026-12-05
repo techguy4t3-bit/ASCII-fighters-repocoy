@@ -1,0 +1,38 @@
+{
+  "version": "1.0",
+  "generator": "repocoy",
+  "originRepoName": "ASCII-fighters",
+  "sourceRepoId": "1457829501",
+  "sourceRepoFullName": "techguy4t3-bit/ASCII-fighters",
+  "boundaryCounts": {
+    "sourceFilesProtected": 7,
+    "includedFilesCount": 4,
+    "failedFilesCount": 0
+  },
+  "excludedSourceFilesCount": 7,
+  "publicRepoName": "ASCII-fighters-repocoy",
+  "publicRepoFullName": "techguy4t3-bit/ASCII-fighters-repocoy",
+  "publishedAt": "2026-12-05",
+  "headline": "ASCII Fighters",
+  "description": "An ASCII based fighting games using math",
+  "summary": "An ASCII based fighting games using math",
+  "license": "CC-BY-4.0",
+  "primaryLanguage": "Python",
+  "includedFiles": [
+    "README.md",
+    "LICENSE",
+    "documentation/ASCII-Fighters-Project-Blueprint.md",
+    ".repocoy/manifest.json"
+  ],
+  "previewImageSource": "none",
+  "selectedAssetIds": [
+    "asset_1457829501_0_README_md",
+    "asset_1457829501_1_ASCII_Fighters_Project_Blueprint_md"
+  ],
+  "assetOverrides": {},
+  "assetReplacements": {},
+  "customFolders": [],
+  "customAssets": [],
+  "quarantineOverrideUnlocked": false,
+  "overriddenAssetIds": []
+}
